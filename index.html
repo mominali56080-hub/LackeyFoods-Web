@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lackey Foods</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+    <style>
+
+      
+  
+
+.custom-arrow {
+  font-size: 3rem;       /* bada arrow */
+  color: black;          /* black arrows */
+  background: none;      /* background hatao */
+  border: none;
+  font-weight: bold;
+  z-index: 10;
+}
+
+.carousel-control-prev {
+  left: -3%;
+}
+
+.carousel-control-next {
+  right: -3%;
+}
+</style>
+ 
+ 
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#"> <img style="margin-left: 10px; width: 110px;" src="LuckyFoods-Logo.svg" alt=""
+          width="90" height="84" class="d-inline-block align-text-top">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button><br><br>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0 ">
+          <li style="margin-left: 39px;"  class="nav-item">
+            <a style="margin: 12px;color: red;" class="nav-link active" aria-current="page" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a style="margin: 12px;" class="nav-link active" aria-current="page" href="About.html">About Us</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a style="margin: 12px; color: black;" class="nav-link dropdown-toggle" href="#" id="navbarDropdown"
+              role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Products
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-item" href="Cow.html">Full Cream Cow Milk</a></li>
+              <li><a class="dropdown-item" href="Bufflo.html">Full Cream Bufflo Milk</a></li>
+              <li>
+                <hr class="dropdown-divider">
+              </li>
+             
+            </ul>
+          </li>
+          <li style="margin: 12px;" class="nav-item dropdown">
+            <a style="color: black;" class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
+              data-bs-toggle="dropdown" aria-expanded="false">
+              Shops
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-item" href="Combo Deals.html">Combo Milk</a></li>
+              <li><a class="dropdown-item" href="Dairy.html">Dairy Products</a></li>
+              <li>
+                <hr class="dropdown-divider">
+              </li>
+            </ul>
+          </li>
+          <li style="margin: 12px;" class="nav-item">
+            <a class="nav-link active" aria-current="page" href="Contact.html">Delivery Areas</a>
+          </li>
+          <li style="margin: 12px;" class="nav-item">
+            <a class="nav-link active" aria-current="page" href="phone.html">Contact</a>
+          </li>
+          <button
+            style="font-size: 15px; width: 110px; height: 54px; border-radius: 34px; margin-left: 135px; background-color: #0065F8;color: white;"
+            type="button"class="btn btn-secondary btn-lg">SHOP <br> NOW</button>
+
+          <i style="margin-left: 34px; margin-top: 13px;" class="bi bi-trash-fill">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-trash-fill"
+              viewBox="0 0 16 16">
+              <path
+                d="M2.5 1a1 1 0 0 0-1 1v1a1 1 0 0 0 1 1H3v9a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2V4h.5a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1H10a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1zm3 4a.5.5 0 0 1 .5.5v7a.5.5 0 0 1-1 0v-7a.5.5 0 0 1 .5-.5M8 5a.5.5 0 0 1 .5.5v7a.5.5 0 0 1-1 0v-7A.5.5 0 0 1 8 5m3 .5v7a.5.5 0 0 1-1 0v-7a.5.5 0 0 1 1 0" />
+          </i>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img style="height: 480px;" src="stck 1.jpg" class="d-block w-100" alt="">
+
+        <!-- Text + Button image ke upar -->
+        <div style="margin-right: 410px;" class="carousel-caption d-none d-md-block">
+          <h5 style="font-size: 35px;">Farm Fresh Milk-Pure & <br>
+            Organic From a top Milk Farm <br>
+            In Karachi.</h5>
+          <p style="font-size: 15px;">We take pride in being a prominet milk distributor in karachi, <br>known for our
+            untmost dedication to delivering fresh milk products to <br>
+            our valued customers </p>
+            <a style="background-color: #0065F8;" href="#" class="btn btn-primary">Get it delivered</a>
+        </div>
+      </div>
+      <div style="height: 480px;" class="carousel-item">
+        <div class="container py-5">
+          <div style="height: 480px;"" class=" row justify-content-center">
+
+            <!-- Card 1 -->
+            <div class="col-md-4">
+              <div class="card">
+                <img src="card family1.jpg" class="card-img-top" alt="...">
+              </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-md-4">
+              <div class="card">
+                <img src="family2.jpg" class="card-img-top" alt="...">
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card">
+                <img src="family3.jpg" class="card-img-top" alt="...">
+
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card">
+                <img src="Home.Milks.jpg" class="card-img-top" alt="...">
+
+              </div>
+            </div>
+
+            <div class="col-md-4">
+              <div class="card">
+                <img src="fun2.jpg" class="card-img-top" alt="...">
+
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card">
+                <img src="love2.jpg" class="card-img-top" alt="...">
+
+              </div>
+            </div>
+
+
+          </div>
+        </div>
+      </div>
+
+      <div style="height: 480px;" class="carousel-item ">
+        <video class="d-block w-100" autoplay muted loop>
+          <source src="Cow Vdo.mp4" type="video/mp4">
+        </video>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+  
+  <div class="row align-items-center g-4">
+  <!-- Left Column -->
+  <div class="col-lg-6 col-md-12">
+    <div class="card border-0 bg-light h-100">
+      <div class="card-body">
+        <h5 class="card-title fs-2 fw-bold">
+          Write the next <br>
+          chapter with Full <br>
+          Cream Cow Milk!
+        </h5>
+        <p class="card-text mt-3">
+          Make your daily meals with the wholesome goodness of the premium creamy taste
+          of Full Cream Fresh Cow Milk from Lucky Foods. Enjoy its delicious taste and
+          health benefits, delivered conveniently to your door with a single call.
+          Essential nutrients. Delivered daily, it’s perfect for your family’s health
+          and wellness.
+        </p>
+        <button type="button" class="btn btn-primary">
+          Review now
+          <i class="bi bi-arrow-right"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Right Column -->
+  <div class="col-lg-6 col-md-12">
+    <div class="card border-0 h-100">
+      <img src="girls.webp" class="img-fluid rounded shadow" alt="Milk Image" style="max-height:380px; object-fit:cover;">
+    </div>
+  </div>
+</div>
+
+
+
+  </div>
+  </div>
+
+
+
+  </div>
+  </div>
+
+  <div class="row">
+  <div class="col-sm-6">
+    <div class="card">
+      <div  style="margin-top: 32px; border: none;background-color:#F5F5F5" class="card-body">
+        <h5 style="margin-left: 22px; font-size: 33px;" class="card-title">Lucky Foods' <br> Exclusive deals!</h5>
+        <p  style="margin-left: 22px; "  class="card-text">Our special deals are designed to bring you <br> the freshest, highest-quality dairy products at <br> unbeatable prices.</p><br><br><br>
+        <h2 style="margin-left: 22px; font-size: 33px;" >All Deals</h2>
+      </div>
+    </div>
+  </div>
+  <div class="col-sm-6">
+    <div class="card">
+      <div class="card-body">
+        <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div style="height: 420px;" class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="c11.webp" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="c15.webp" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="c13.webp" class="d-block w-100" alt="...">
+    </div>
+     <div class="carousel-item">
+      <img src="c33.webp" class="d-block w-100" alt="...">
+    </div>
+     <div class="carousel-item">
+      <img src="c34.webp" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+       
+      </div>
+    </div>
+  </div>
+</div> 
+
+</div>
+
+<div class="container-fluid p-0">
+  <div class="ratio ratio-16x9">
+    <iframe 
+      src="https://www.youtube.com/embed/36iF40EUJ_I?si=8WFhkM6zWkVBg7x7&autoplay=1&mute=1&loop=1&playlist=36iF40EUJ_I"
+      title="YouTube video player"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      allowfullscreen>
+    </iframe>
+  </div>
+</div><br>
+  <figure class="text-center">
+  <blockquote class="blockquote">
+    <p style="font-size: 34px; color: #0065F8;font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">See what our customer are speaking!</p>
+  </blockquote><br>
+  <figcaption class="blockquote-footer">
+    Someone famous in <cite title="Source Title"><p style="font-size: 22px; color: black;">Lucky foods" refer to dishes consumed to attract good  fortune, <br> with traditions varying globally. Common examples include greens <br> like cabbage (symbolizing money),  pork <br> (representing progress and prosperity), grapes eaten at <br> midnight for each month, legumes like beans <br> (symbolizing coins), and round foods such as cakes <br> (representing eternity and the cyclical nature of life). </p></cite>
+  </figcaption>
+</figure> <br><br>
+<div class="container-fluid bg-dark text-white d-flex align-items-center justify-content-center" 
+     style="background: url('mom.webp') center/cover no-repeat; height: 100vh;">
+  <div class="text-center">
+    <p class="text-uppercase">You Make It Special</p>
+    <h1 class="fw-bold display-4">Discover Delicious Recipes with Lucky Foods</h1>
+    <p class="lead">
+      Using Lucky Foods’ fresh and wholesome dairy products. Whether cooking for your family 
+      or experimenting with new dishes, our recipe search section makes it simple to find 
+      inspiration for every occasion.
+    </p>
+
+    <!-- Search Bar -->
+    <div class="input-group mt-4 mx-auto" style="max-width: 600px;">
+      <input type="text" class="form-control" placeholder="Search by recipes..." aria-label="Search">
+      <button class="btn btn-dark" type="button">
+        <i class="bi bi-search">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-search" viewBox="0 0 16 16">
+  <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0"/>
+</svg>
+        </i>
+      </button>
+    </div>
+  </div>
+</div>
+<div class="container my-5">
+  <h2 class="text-center fw-bold">Our most popular recipes</h2>
+  <p class="text-center text-muted">
+    Explore our recipes and kickstart your day with the perfect meal!
+  </p>
+
+  <div id="recipeCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-wrap="true">
+    <div class="carousel-inner">
+
+      <!-- Slide 1 -->
+      <div class="carousel-item active">
+        <div class="row">
+          <div class="col-md-3 col-12">
+            <div class="card border-0">
+              <img src="s1.jpg" class="card-img-top" alt="French Toast">
+              <div class="card-body text-center">
+                <h6 class="fw-bold">French Toast Recipe</h6>
+                <button class="btn btn-primary btn-sm">Review now →</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3 col-12">
+            <div class="card border-0">
+              <img src="s2.webp" class="card-img-top" alt="Dahi Bhalla">
+              <div class="card-body text-center">
+                <h6 class="fw-bold">Karachi-Style Dahi Bhalla</h6>
+                <button class="btn btn-primary btn-sm">Review now →</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3 col-12">
+            <div class="card border-0">
+              <img src="s3.jpg" class="card-img-top" alt="Paratha Roll">
+              <div class="card-body text-center">
+                <h6 class="fw-bold">Protein-Packed Paratha Roll</h6>
+                <button class="btn btn-primary btn-sm">Review now →</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3 col-12">
+            <div class="card border-0">
+              <img src="s4.jpg" class="card-img-top" alt="Mango Lassi">
+              <div class="card-body text-center">
+                <h6 class="fw-bold">Refreshing Mango Lassi</h6>
+                <button class="btn btn-primary btn-sm">Review now →</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="carousel-item">
+        <div class="row">
+          <div class="col-md-3 col-12">
+            <div class="card border-0">
+              <img src="cro3.jpg" class="card-img-top" alt="Recipe 5">
+              <div class="card-body text-center">
+                <h6 class="fw-bold">Karachi-Style Dahi Bhalla</h6>
+                <button class="btn btn-primary btn-sm">Review now →</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3 col-12">
+            <div class="card border-0">
+              <img src="s6.jpg" class="card-img-top" alt="Recipe 6">
+              <div class="card-body text-center">
+                <h6 class="fw-bold">Refreshing Mango Lassi</h6>
+                <button class="btn btn-primary btn-sm">Review now →</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3 col-12">
+            <div class="card border-0">
+              <img src="cro2.jpg" class="card-img-top" alt="Recipe 7">
+              <div class="card-body text-center">
+                <h6 class="fw-bold">French Toast Recipe</h6>
+                <button class="btn btn-primary btn-sm">Review now →</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3 col-12">
+            <div class="card border-0">
+              <img src="cro1.jpg" class="card-img-top" alt="Recipe 8">
+              <div class="card-body text-center">
+                <h6 class="fw-bold">Refreshing Mango Lassi</h6>
+                <button class="btn btn-primary btn-sm">Review now →</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+  
+
+    </div>
+
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#recipeCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#recipeCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+</div>
+
+
+<footer class="bg-white border-top pt-4">
+  <div class="container">
+    <div class="row text-center text-md-start align-items-center">
+
+     
+      <div class="col-md-3 mb-3">
+        <img src="LuckyFoods-Logo.svg" alt="Lucky Foods" class="img-fluid" style="max-width:160px;">
+      </div>
+
+     
+      <div class="col-md-6 mb-3">
+    
+        <div class="mb-2">
+          <a href="#" class="btn btn-dark btn-sm rounded-circle mx-1">
+            <i class="fab fa-facebook-f">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-facebook" viewBox="0 0 16 16">
+  <path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951"/>
+</svg>
+            </i>
+          </a>
+          <a href="#" class="btn btn-dark btn-sm rounded-circle mx-1">
+            <i class="fab fa-instagram">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-instagram" viewBox="0 0 16 16">
+  <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"/>
+</svg>
+            </i>
+          </a>
+          <a href="#" class="btn btn-dark btn-sm rounded-circle mx-1">
+            <i class="fab fa-youtube">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-youtube" viewBox="0 0 16 16">
+  <path d="M8.051 1.999h.089c.822.003 4.987.033 6.11.335a2.01 2.01 0 0 1 1.415 1.42c.101.38.172.883.22 1.402l.01.104.022.26.008.104c.065.914.073 1.77.074 1.957v.075c-.001.194-.01 1.108-.082 2.06l-.008.105-.009.104c-.05.572-.124 1.14-.235 1.558a2.01 2.01 0 0 1-1.415 1.42c-1.16.312-5.569.334-6.18.335h-.142c-.309 0-1.587-.006-2.927-.052l-.17-.006-.087-.004-.171-.007-.171-.007c-1.11-.049-2.167-.128-2.654-.26a2.01 2.01 0 0 1-1.415-1.419c-.111-.417-.185-.986-.235-1.558L.09 9.82l-.008-.104A31 31 0 0 1 0 7.68v-.123c.002-.215.01-.958.064-1.778l.007-.103.003-.052.008-.104.022-.26.01-.104c.048-.519.119-1.023.22-1.402a2.01 2.01 0 0 1 1.415-1.42c.487-.13 1.544-.21 2.654-.26l.17-.007.172-.006.086-.003.171-.007A100 100 0 0 1 7.858 2zM6.4 5.209v4.818l4.157-2.408z"/>
+</svg>
+            </i>
+          </a>
+        </div>
+
+            <ul class="nav justify-content-center flex-wrap">
+          <li class="nav-item"><a href="#" class="nav-link fw-bold text-dark">Terms & Conditions</a></li>
+          <li class="nav-item"><a href="#" class="nav-link fw-bold text-dark">Privacy Policy</a></li>
+          <li class="nav-item"><a href="#" class="nav-link fw-bold text-dark">Contact Us</a></li>
+          <li class="nav-item"><a href="#" class="nav-link fw-bold text-dark">Order Now</a></li>
+        </ul>
+      </div>
+
+    
+      <div class="col-md-3 mb-3"></div>
+    </div>
+
+    
+    <div class="text-center mt-4">
+      <p class="mb-1">
+        For Orders and Inquiries: 
+        <a href="tel:+923097867865" class="text-primary">0000000000000</a>
+      </p>
+      <p class="mb-1">Copyright © 2025 Lucky Foods. All rights reserved.</p>
+      <p class="mb-1">Subsidiary of</p>
+      <small class="text-muted fst-italic">Crafted by <b>Noah Digital Solutions.</b></small>
+    </div>
+  </div>
+</footer>
+
+
+
+
+  
+
+ 
+
+
+  
+
+
+
+
+
+
+</body>
+
+</html>
